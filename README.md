@@ -1,4 +1,4 @@
-<h1 align="center">🏦 Loan Prediction System 🏦</h1>
+<h1 align="center">🍷 Wine Quality Prediction 🍷</h1>
 
 <p align="center">
   🚀 Machine Learning Project | 📊 Classification Model | 🌳 Random Forest Classifier
@@ -15,49 +15,51 @@
 
 ## 📌 About The Project
 
-**Loan Prediction System** is a Machine Learning classification project that predicts whether a customer's loan application will be **Approved or Rejected** based on applicant information.
+**Wine Quality Prediction** is a Machine Learning classification project that predicts whether a wine is **Good Quality or Bad Quality** based on its chemical properties.
 
-The project uses a **Random Forest Classifier** trained on historical loan application data to learn patterns and make predictions.
+The model is trained using wine physicochemical features and uses a **Random Forest Classifier** to classify wine quality.
 
 The complete Machine Learning workflow includes:
 
-- Data Collection
+- Data Loading
 - Data Cleaning
 - Exploratory Data Analysis (EDA)
-- Feature Encoding
+- Feature Engineering
 - Feature Scaling
 - Model Training
 - Model Evaluation
-- Model Saving
+- Prediction
 
 ---
 
 ## 🎯 Objective
 
-The main objective of this project is to build a machine learning model that can help financial institutions predict loan approval decisions based on customer details.
+The main objective of this project is to build a Machine Learning model that can analyze wine characteristics and predict its quality.
 
 ---
 
 ## 📊 Dataset Features
 
-The model uses the following input features:
+The dataset contains different chemical properties of wine:
 
-- 👤 Gender
-- 💍 Married Status
-- 👨‍👩‍👧 Dependents
-- 🎓 Education
-- 💼 Self Employed
-- 💰 Applicant Income
-- 💰 Coapplicant Income
-- 💵 Loan Amount
-- 📅 Loan Amount Term
-- 💳 Credit History
-- 🏠 Property Area
+- 🍷 Fixed Acidity
+- 🍷 Volatile Acidity
+- 🍋 Citric Acid
+- 🍬 Residual Sugar
+- 🧂 Chlorides
+- 🌫️ Free Sulfur Dioxide
+- 🌫️ Total Sulfur Dioxide
+- 💧 Density
+- ⚗️ pH
+- 🧪 Sulphates
+- 🍇 Alcohol
 
 ### Target Variable:
 
-- ✅ Loan Approved
-- ❌ Loan Not Approved
+Wine Quality:
+
+- ✅ Good Quality Wine
+- ❌ Bad Quality Wine
 
 ---
 
@@ -65,7 +67,7 @@ The model uses the following input features:
 
 ### 🌳 Random Forest Classifier
 
-The project uses **Random Forest Classifier**, an ensemble learning algorithm that combines multiple decision trees to improve prediction accuracy and reduce overfitting.
+The project uses **Random Forest Classifier**, an ensemble learning algorithm that combines multiple decision trees to improve accuracy and reduce overfitting.
 
 Model:
 
